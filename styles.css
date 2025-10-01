@@ -1,0 +1,42 @@
+body {
+    margin: 0;
+    background:#D0E4F5;
+    padding-top: 100px;
+}
+
+header {
+  text-align: center;
+  font-style: italic;
+}
+
+nav {
+    text-align: center;
+    bottom: 20px;
+}
+
+section{
+  font-style: italic;
+  float: left;
+  width: 60%;
+  margin-left: 15px;
+  background-color: #FDDBDB;
+  border-radius: 25px;
+  padding: 20px;  
+}
+
+aside {
+  width: 25%;
+  float: right;
+  font-style: italic;
+  background-color: #FDDBDB;
+  border-radius: 25px;
+  padding: 20px;
+  margin-right: 15px;
+}
+
+footer {
+    clear: both;
+    position: relative;
+    top: 20px;
+    text-align: center;
+}
